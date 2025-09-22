@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>💰 Budget Calculator</h1>
+
+  <section>
+    <h2>Monthly Income</h2>
+    <label>Allowance: <input type="number" id="allowance" value="0"></label><br>
+    <label>Hourly Rate: <input type="number" id="hourlyRate" value="0"></label><br>
+    <label>Hours Worked: <input type="number" id="hoursWorked" value="0"></label><br>
+    <label>Freelance per Gig: <input type="number" id="gigIncome" value="0"></label><br>
+    <label>Number of Gigs: <input type="number" id="gigsDone" value="0"></label>
+  </section>
+
+  <section>
+    <h2>Expenses</h2>
+    <label>Total Expenses: <input type="number" id="expenses" value="0"></label>
+  </section>
+
+  <section>
+    <h2>Savings Goal</h2>
+    <label>Current Savings: <input type="number" id="currentSavings" value="0"></label><br>
+    <label>Target Amount: <input type="number" id="goalAmount" value="0"></label>
+  </section>
+
+  <button onclick="calculateBudget()">Calculate</button>
+
+  <section id="results">
+    <h2>Results</h2>
+    <p id="netBalance"></p>
+    <p id="monthsToGoal"></p>
+    <p id="hoursToGoal"></p>
+    <p id="emergencyFund"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
